@@ -1,0 +1,10 @@
+{
+  "domain": "goodhome",
+  "name": "GoodHome (sécurisé)",
+  "documentation": "https://github.com/K0n3k/Goodhome_HomeAssistant",
+  "codeowners": [],
+  "requirements": [],
+  "iot_class": "cloud_polling",
+  "version": "1.0.1",
+  "config_flow": true
+}
